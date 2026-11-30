@@ -69,17 +69,27 @@
     }
     ::selection { background: #e9ded3; }
     header::after { content: ""; display: block; clear: both; }
-    .headshot {
+    .portrait {
       float: left;
-      display: block;
       width: 181.25px;
+      margin: 1px 22px 0 0;
+    }
+    .headshot {
+      display: block;
+      width: 100%;
       height: auto;
       object-fit: cover;
       object-position: center 39%;
       border: 1px solid var(--brown-light);
       padding: 0;
       background: none;
-      margin: 1px 22px 11px 0;
+      margin: 0;
+    }
+    .photo-credit {
+      font-size: 10pt;
+      line-height: 1.2;
+      margin-top: 2px;
+      text-align: left;
     }
     .intro { max-width: 100%; }
     .contact { margin-bottom: 0; }
@@ -148,9 +158,8 @@
       main { width: min(100% - 36px, 740px); margin-top: 48px; }
       h1 { font-size: 25px; margin-bottom: 14px; }
       h2 { margin-top: 20px; }
-      .headshot {
+      .portrait {
         width: 143.75px;
-        height: auto;
         margin-right: 14px;
         margin-bottom: 8px;
       }
@@ -166,7 +175,10 @@
   <main>
     <header>
       <h1>John Schindler</h1>
-      <img class="headshot" src="headshot.jpg" alt="Portrait of John Schindler" width="660" height="722">
+      <figure class="portrait">
+        <img class="headshot" src="headshot.jpg" alt="Portrait of John Schindler" width="660" height="722">
+        <figcaption class="photo-credit">Photo credits: Carmen Wong</figcaption>
+      </figure>
       <div class="intro">
         <p>I am a PhD candidate in philosophy at the University of Pittsburgh (2023- ), supervised by <a href="https://www.ocf.berkeley.edu/~nethsven/" target="_blank">Sven Neth</a> and <a href="https://harveylederman.com/" target="_blank">Harvey Lederman</a>. I'm visiting NYU during 2026-27. </p>
         <p>My dissertation studies how to rationally choose when you lack preferences between some of your options. In a previous project, I defended a new version of the revision theory of truth under the supervision of <a href="https://anilguptapitt.com/" target="_blank">Anil Gupta</a>. Besides decision theory and the philosophy of language, I have broad philosophical interests, including in epistemology, aesthetics, and the philosophy of music.</p>
@@ -265,7 +277,7 @@
     // Match the portrait width to the rendered name, including after fonts load.
     (() => {
       const name = document.querySelector("header h1");
-      const photo = document.querySelector(".headshot");
+      const photo = document.querySelector(".portrait");
       const alignPhoto = () => {
         photo.style.width = `${name.getBoundingClientRect().width}px`;
       };
