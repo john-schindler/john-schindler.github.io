@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Piano recordings by John Schindler.">
+  <title>John Schindler | Piano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #000000;
+      --brown: #694021;
+      --brown-light: #b5a18e;
+      --muted: #000000;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: "EB Garamond", Garamond, Georgia, serif;
+      font-size: 17px;
+      line-height: 1.38;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(740px, calc(100% - 48px));
+      margin: 62px auto 58px;
+    }
+    h1, h2 {
+      font-family: "EB Garamond", serif;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    h1 {
+      font-weight: 400;
+    font-variant-caps: normal;
+    margin: 0 0 16px;
+    font-size: 36px;
+    letter-spacing: -0.3px;
+    line-height: 1.2;
+    }
+    h2 {
+      margin: 21px 0 7px;
+      font-size: 24px;
+      letter-spacing: -0.20px;
+      line-height: 1.24;
+    }
+    p { margin: 0 0 10px; }
+    a {
+      color: var(--brown);
+      text-decoration: underline;
+      text-decoration-color: rgba(105,64,33,.52);
+      text-underline-offset: 2px;
+      text-decoration-thickness: .055em;
+    }
+    a:hover { text-decoration-color: var(--brown); }
+    a:focus-visible {
+      outline: 2px solid var(--brown);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+    ::selection { background: #e9ded3; }
+    .back { margin: 0 0 18px; }
+    .recording { margin: 0 0 25px; }
+    .recording h2 { font-size: 20px; font-weight: 500; margin: 0 0 9px; }
+    .recording iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      border: 0;
+    }
+    .video-link { margin: 5px 0 0; font-size: 0.85em; }
+    @media (max-width: 540px) {
+      body { font-size: 17px; line-height: 1.40; }
+      main { width: min(100% - 36px, 740px); margin-top: 48px; }
+      h1 { font-size: 25px; margin-bottom: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Recordings</h1>
+    <p class="back"><a href="index.html">← Back to homepage</a></p>
+    <section class="recording">
+      <h2>Nikolai Medtner: Sonata No. 7 in E minor, Op. 25 No. 2 (&quot;Night Wind&quot;) (1912)</h2>
+      <iframe src="https://www.youtube-nocookie.com/embed/472Yx-SlWn0" title="Nikolai Medtner: Sonata No. 7 in E minor, Op. 25 No. 2 (&quot;Night Wind&quot;) (1912)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p class="video-link"><a href="https://www.youtube.com/watch?v=472Yx-SlWn0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+    </section>
+    <section class="recording">
+      <h2>Kaija Saariaho: Prelude (2007)</h2>
+      <iframe src="https://www.youtube-nocookie.com/embed/Duhh6jfgsIk" title="Kaija Saariaho: Prelude (2007)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p class="video-link"><a href="https://www.youtube.com/watch?v=Duhh6jfgsIk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+    </section>
+  </main>
+</body>
+</html>

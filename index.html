@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="John Schindler is a philosophy PhD student at the University of Pittsburgh working in decision theory, logic, and philosophy of language.">
+  <title>John Schindler | Philosophy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #000000;
+      --brown: #694021;
+      --brown-light: #b5a18e;
+      --muted: #000000;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: "EB Garamond", Garamond, Georgia, serif;
+      font-size: 17px;
+      line-height: 1.38;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(740px, calc(100% - 48px));
+      margin: 36px auto 58px;
+    }
+    h1, h2 {
+      font-family: "EB Garamond", serif;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    h1 {
+      width: fit-content;
+      font-weight: 400;
+    font-variant-caps: normal;
+    margin: 0 0 16px;
+    font-size: 36px;
+    letter-spacing: -0.3px;
+    line-height: 1.2;
+    }
+    h2 {
+      margin: 21px 0 7px;
+      font-size: 24px;
+      letter-spacing: -0.20px;
+      line-height: 1.24;
+    }
+    p { margin: 0 0 10px; }
+    a {
+      color: var(--brown);
+      text-decoration: underline;
+      text-decoration-color: rgba(105,64,33,.52);
+      text-underline-offset: 2px;
+      text-decoration-thickness: .055em;
+    }
+    a:hover { text-decoration-color: var(--brown); }
+    a:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--brown);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+    ::selection { background: #e9ded3; }
+    header::after { content: ""; display: block; clear: both; }
+    .headshot {
+      float: left;
+      display: block;
+      width: 181.25px;
+      height: auto;
+      object-fit: cover;
+      object-position: center 39%;
+      border: 1px solid var(--brown-light);
+      padding: 0;
+      background: none;
+      margin: 1px 22px 11px 0;
+    }
+    .intro { max-width: 100%; }
+    .contact { margin-bottom: 0; }
+    .publication-list { margin: 0; padding: 0; list-style: none; }
+    .publication-list li { margin: 0 0 5px; padding: 0; }
+    .publication-list li:last-child { margin-bottom: 0; }
+    .publication-list .static-paper { padding-left: 18px; }
+    details { margin: 0; }
+    summary {
+      display: grid;
+      grid-template-columns: 12px minmax(0, 1fr);
+      column-gap: 6px;
+      cursor: pointer;
+      list-style: none;
+      width: 100%;
+      border-radius: 1px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::marker { content: ""; }
+    .arrow {
+      font-family: "Source Sans 3", Arial, sans-serif;
+      display: inline-block;
+      align-self: start;
+      transform-origin: 49% 52%;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--brown);
+      transition: transform 140ms ease;
+      user-select: none;
+    }
+    details[open] .arrow { transform: rotate(90deg); }
+    .entry { min-width: 0; }
+    .paper-title { font-weight: 500; }
+    .paper-note {
+      display: block;
+      font-weight: 400;
+      font-style: italic;
+      font-size: 0.85em;
+      line-height: 1.25;
+      margin-top: 0;
+      padding-top: 1px;
+      padding-left: 12px;
+      border-left: 2px solid transparent;
+    }
+    details[open] .paper-note {
+      border-left-color: var(--brown-light);
+    }
+    details:has(.paper-note) > .abstract {
+      margin-top: 0;
+      padding-top: 7px;
+    }
+    .paper-meta { color: var(--ink); }
+    .abstract {
+      margin: 7px 0 9px 18px;
+      padding-left: 12px;
+      border-left: 2px solid var(--brown-light);
+      color: #4e4a46;
+      font-size: 17px;
+      line-height: 1.38;
+    }
+    .abstract p { margin: 0; }
+    .placeholder { color: var(--muted); font-style: italic; }
+    .teaching p { margin-bottom: 0; }
+    @media (max-width: 540px) {
+      body { font-size: 17px; line-height: 1.40; }
+      main { width: min(100% - 36px, 740px); margin-top: 48px; }
+      h1 { font-size: 25px; margin-bottom: 14px; }
+      h2 { margin-top: 20px; }
+      .headshot {
+        width: 143.75px;
+        height: auto;
+        margin-right: 14px;
+        margin-bottom: 8px;
+      }
+      .abstract { font-size: 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .arrow { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>John Schindler</h1>
+      <img class="headshot" src="headshot.jpg" alt="Portrait of John Schindler" width="660" height="722">
+      <div class="intro">
+        <p>I am a PhD candidate in philosophy at the University of Pittsburgh (2023- ), supervised by <a href="https://www.ocf.berkeley.edu/~nethsven/" target="_blank">Sven Neth</a> and <a href="https://harveylederman.com/" target="_blank">Harvey Lederman</a>. I'm visiting NYU during 2026-27. </p>
+        <p>My dissertation studies how to rationally choose when you lack preferences between some of your options. In a previous project, I defended a new version of the revision theory of truth under the supervision of <a href="https://anilguptapitt.com/" target="_blank">Anil Gupta</a>. Besides decision theory and the philosophy of language, I have broad philosophical interests, including in epistemology, aesthetics, and the philosophy of music.</p>
+        <p class="contact">Send me an email at <span id="contact-email">my university email (enable JavaScript to display the address)</span>. Here is my <a href="John-Schindler-CV.pdf">CV</a>.</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Publications</h2>
+      <ul class="publication-list">
+        <li>
+          <details>
+            <summary aria-label="Toggle abstract for Revision Theory without ω-Inconsistency">
+              <span class="arrow" aria-hidden="true">▸</span>
+              <span class="entry"><span class="paper-title">“<a href="https://doi.org/10.1017/S1755020326101142">Revision Theory without ω-Inconsistency</a>,”</span> <span class="paper-meta"><i>The Review of Symbolic Logic</i> 19, no. 3 (2026): 602–633.</span></span>
+            </summary>
+            <div class="abstract"><p>Many of the most promising forms of the revision theory of definitions generate ω-inconsistencies. I develop a new ω-consistent revision theory, S<sup>#N</sup>, and argue that revision theorists have good reasons to favor ω-consistency. The theory avoids the pressures that have motivated ω-inconsistent alternatives and performs well by several criteria for evaluating revision theories. I suggest that S<sup>#N</sup> is the best available revision theory.</p></div>
+          </details>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="work-heading">
+      <h2 id="work-heading">Papers in progress</h2>
+      <ul class="publication-list">
+        <li>
+          <details>
+            <summary>
+              <span class="arrow" aria-hidden="true">▸</span>
+              <span class="entry">
+                <span class="paper-title">A paper defending a new decision theory for incomplete preferences</span>
+                <span class="paper-note">in progress</span>
+              </span>
+            </summary>
+            <div class="abstract"><p>I defend a new decision theory, <i>state-dependent expected multi-utility theory</i> (SEMU), as the best decision theory that allows one to avoid “taking the sugar” in Caspar Hare's Opaque Sweetening puzzle. I argue that SEMU surpasses the leading competitor, Hare’s Deferentialism, both by minimizing violations of compelling principles and by explaining a puzzling feature of both decision theories: that rational preferences can depend upon the state of the world in which an outcome is received.</p></div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="arrow" aria-hidden="true">▸</span>
+              <span class="entry">
+                <span class="paper-title">A paper arguing against the axiom of Negative Dominance in decision theory</span>
+                <span class="paper-note">under review; email me for a draft</span>
+              </span>
+            </summary>
+            <div class="abstract"><p>The principle of Negative Dominance says that if one option can't turn out better than another, then it is not better <em>ex ante</em>. I use a striking series of apparent counterexamples to argue that Negative Dominance does not hold for incomplete preferences. I then explain why we should not find the principle's motivation compelling.</p></div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="arrow" aria-hidden="true">▸</span>
+              <span class="entry">
+                <span class="paper-title">A paper about rational requirements on stochastic choice</span>
+                <span class="paper-note">in progress</span>
+              </span>
+            </summary>
+            <div class="abstract"><p>When your rational preferences don't settle which of your options you ought to choose, standard decision theory says merely that you may choose any of a set of options permitted by your preferences. But this paper tentatively argues that further rational requirements govern the chances with which you'll choose any given permissible option. I then construct a new theory of rational stochastic choice.</p></div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="arrow" aria-hidden="true">▸</span>
+              <span class="entry">
+                <span class="paper-title">A paper on reflection principles and ω-inconsistent truth theories</span>
+                <span class="paper-note">under review; email me for a draft</span>
+              </span>
+            </summary>
+            <div class="abstract"><p>I argue, <em>contra</em> Anil Gupta, that the revision theory must not tolerate ω-inconsistency. Proof-theoretic forms of ω-inconsistency must reject reflection principles for Peano Arithmetic, which I argue is an unacceptable epistemic cost. Semantic forms of ω-inconsistency violate natural principles about categorical truth. I present a family of ω-consistent revision systems to demonstrate the strength and viability of intolerant revision theories.</p></div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="arrow" aria-hidden="true">▸</span>
+              <span class="entry">
+                <span class="paper-title">A paper studying lesser-known versions of the revision theory</span>
+                <span class="paper-note">under review; email me for a draft</span>
+              </span>
+            </summary>
+            <div class="abstract"><p>I study a substantial family of revision systems for circular definitions, many of which have received little attention. I exhaustively compare the systems by strength, determine the complexities of their logics (thus resolving a couple of open questions), and investigate which important properties of entailment they satisfy.</p></div>
+          </details>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="extras">
+      <h2 id="extras-heading">More about me</h2>
+      <p>Before switching to philosophy, I did my bachelor's degree in classical piano at Juilliard. <a href="recordings.html">Some recordings →</a></p>
+      <p>My partner <a href="https://phil.uic.edu/profiles/wang-carmen/" target="_blank">Carmen Wong (Wang)</a> is a philosopher and cellist. </p>
+    </section>
+  </main>
+  <script>
+    // Match the portrait width to the rendered name, including after fonts load.
+    (() => {
+      const name = document.querySelector("header h1");
+      const photo = document.querySelector(".headshot");
+      const alignPhoto = () => {
+        photo.style.width = `${name.getBoundingClientRect().width}px`;
+      };
+      alignPhoto();
+      if (document.fonts) document.fonts.ready.then(alignPhoto);
+      if (typeof ResizeObserver !== "undefined") {
+        new ResizeObserver(alignPhoto).observe(name);
+      } else {
+        window.addEventListener("resize", alignPhoto);
+      }
+    })();
+
+    // Assemble the email address in the browser to deter simple email harvesters.
+    (() => {
+      const address = ["jschindler", "pitt", "edu"];
+      const email = address[0] + String.fromCharCode(64) + address.slice(1).join(".");
+      const link = document.createElement("a");
+      link.href = "mailto:" + email;
+      link.textContent = email;
+      document.getElementById("contact-email").replaceWith(link);
+    })();
+  </script>
+</body>
+</html>
